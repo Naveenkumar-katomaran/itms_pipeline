@@ -1,0 +1,28 @@
+{
+    "camera_id": "c084fe39-edcd-4811-afea-6cdbd930ddbf",
+    "camera_name": "c12",
+    "rtsp_url": "rtsp://localhost:8554/c084fe39-edcd-4811-afea-6cdbd930ddbf",
+    "roi_points": [
+        [
+            0.1875,
+            0.1792
+        ],
+        [
+            0.8023,
+            0.1569
+        ],
+        [
+            0.993,
+            0.5069
+        ],
+        [
+            0.9984,
+            0.9944
+        ],
+        [
+            0.0695,
+            0.9958
+        ]
+    ],
+    "roi_enabled": true
+}

@@ -1,0 +1,922 @@
+services:
+  # ── Camera Streamer c1 ────────────────────────────────────
+  itms-streamer-c1:
+    # build: .
+    image: itms-pipeline-service:latest
+    container_name: itms-streamer-c1
+    restart: unless-stopped
+    network_mode: "host"
+    runtime: nvidia
+    environment:
+      - CAMERA_NAME=c1
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    volumes:
+      - ./config.json:/app/config.json:ro
+      - ./cameras:/app/cameras:ro
+      - ./models:/app/models:ro
+      - ./logs:/app/logs
+      - ./videos:/app/videos:ro
+      - /tmp/itms_events:/tmp/itms_events
+  
+  # ── Camera Streamer c2 ────────────────────────────────────
+  itms-streamer-c2:
+    image: itms-pipeline-service:latest
+    container_name: itms-streamer-c2
+    restart: unless-stopped
+    network_mode: "host"
+    runtime: nvidia
+    environment:
+      - CAMERA_NAME=c2
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    volumes:
+      - ./config.json:/app/config.json:ro
+      - ./cameras:/app/cameras:ro
+      - ./models:/app/models:ro
+      - ./logs:/app/logs
+      - ./videos:/app/videos:ro
+      - /tmp/itms_events:/tmp/itms_events
+
+    # ── Camera Streamer c3 ────────────────────────────────────
+  itms-streamer-c3:
+    image: itms-pipeline-service:latest
+    container_name: itms-streamer-c3
+    restart: unless-stopped
+    network_mode: "host"
+    runtime: nvidia
+    environment:
+      - CAMERA_NAME=c3
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    volumes:
+      - ./config.json:/app/config.json:ro
+      - ./cameras:/app/cameras:ro
+      - ./models:/app/models:ro
+      - ./logs:/app/logs
+      - ./videos:/app/videos:ro
+      - /tmp/itms_events:/tmp/itms_events
+
+    # ── Camera Streamer c4 ────────────────────────────────────
+  itms-streamer-c4:
+    image: itms-pipeline-service:latest
+    container_name: itms-streamer-c4
+    restart: unless-stopped
+    network_mode: "host"
+    runtime: nvidia
+    environment:
+      - CAMERA_NAME=c4
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    volumes:
+      - ./config.json:/app/config.json:ro
+      - ./cameras:/app/cameras:ro
+      - ./models:/app/models:ro
+      - ./logs:/app/logs
+      - ./videos:/app/videos:ro
+      - /tmp/itms_events:/tmp/itms_events
+
+    # ── Camera Streamer c5 ────────────────────────────────────
+  itms-streamer-c5:
+    image: itms-pipeline-service:latest
+    container_name: itms-streamer-c5
+    restart: unless-stopped
+    network_mode: "host"
+    runtime: nvidia
+    environment:
+      - CAMERA_NAME=c5
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    volumes:
+      - ./config.json:/app/config.json:ro
+      - ./cameras:/app/cameras:ro
+      - ./models:/app/models:ro
+      - ./logs:/app/logs
+      - ./videos:/app/videos:ro
+      - /tmp/itms_events:/tmp/itms_events
+
+    # ── Camera Streamer c6 ────────────────────────────────────
+  itms-streamer-c6:
+    image: itms-pipeline-service:latest
+    container_name: itms-streamer-c6
+    restart: unless-stopped
+    network_mode: "host"
+    runtime: nvidia
+    environment:
+      - CAMERA_NAME=c6
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    volumes:
+      - ./config.json:/app/config.json:ro
+      - ./cameras:/app/cameras:ro
+      - ./models:/app/models:ro
+      - ./logs:/app/logs
+      - ./videos:/app/videos:ro
+      - /tmp/itms_events:/tmp/itms_events
+
+    # ── Camera Streamer c7 ────────────────────────────────────
+  itms-streamer-c7:
+    image: itms-pipeline-service:latest
+    container_name: itms-streamer-c7
+    restart: unless-stopped
+    network_mode: "host"
+    runtime: nvidia
+    environment:
+      - CAMERA_NAME=c7
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    volumes:
+      - ./config.json:/app/config.json:ro
+      - ./cameras:/app/cameras:ro
+      - ./models:/app/models:ro
+      - ./logs:/app/logs
+      - ./videos:/app/videos:ro
+      - /tmp/itms_events:/tmp/itms_events
+
+    # ── Camera Streamer c8 ────────────────────────────────────
+  itms-streamer-c8:
+    image: itms-pipeline-service:latest
+    container_name: itms-streamer-c8
+    restart: unless-stopped
+    network_mode: "host"
+    runtime: nvidia
+    environment:
+      - CAMERA_NAME=c8
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    volumes:
+      - ./config.json:/app/config.json:ro
+      - ./cameras:/app/cameras:ro
+      - ./models:/app/models:ro
+      - ./logs:/app/logs
+      - ./videos:/app/videos:ro
+      - /tmp/itms_events:/tmp/itms_events
+
+    # ── Camera Streamer c9 ────────────────────────────────────
+  itms-streamer-c9:
+    image: itms-pipeline-service:latest
+    container_name: itms-streamer-c9
+    restart: unless-stopped
+    network_mode: "host"
+    runtime: nvidia
+    environment:
+      - CAMERA_NAME=c9
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    volumes:
+      - ./config.json:/app/config.json:ro
+      - ./cameras:/app/cameras:ro
+      - ./models:/app/models:ro
+      - ./logs:/app/logs
+      - ./videos:/app/videos:ro
+      - /tmp/itms_events:/tmp/itms_events
+
+    # ── Camera Streamer c10 ────────────────────────────────────
+  itms-streamer-c10:
+    image: itms-pipeline-service:latest
+    container_name: itms-streamer-c10
+    restart: unless-stopped
+    network_mode: "host"
+    runtime: nvidia
+    environment:
+      - CAMERA_NAME=c10
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    volumes:
+      - ./config.json:/app/config.json:ro
+      - ./cameras:/app/cameras:ro
+      - ./models:/app/models:ro
+      - ./logs:/app/logs
+      - ./videos:/app/videos:ro
+      - /tmp/itms_events:/tmp/itms_events
+
+    # ── Camera Streamer c11 ────────────────────────────────────
+  itms-streamer-c11:
+    image: itms-pipeline-service:latest
+    container_name: itms-streamer-c11
+    restart: unless-stopped
+    network_mode: "host"
+    runtime: nvidia
+    environment:
+      - CAMERA_NAME=c11
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    volumes:
+      - ./config.json:/app/config.json:ro
+      - ./cameras:/app/cameras:ro
+      - ./models:/app/models:ro
+      - ./logs:/app/logs
+      - ./videos:/app/videos:ro
+      - /tmp/itms_events:/tmp/itms_events
+
+    # ── Camera Streamer c12 ────────────────────────────────────
+  itms-streamer-c12:
+    image: itms-pipeline-service:latest
+    container_name: itms-streamer-c12
+    restart: unless-stopped
+    network_mode: "host"
+    runtime: nvidia
+    environment:
+      - CAMERA_NAME=c12
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    volumes:
+      - ./config.json:/app/config.json:ro
+      - ./cameras:/app/cameras:ro
+      - ./models:/app/models:ro
+      - ./logs:/app/logs
+      - ./videos:/app/videos:ro
+      - /tmp/itms_events:/tmp/itms_events
+
+    # ── Camera Streamer c13 ────────────────────────────────────
+  itms-streamer-c13:
+    image: itms-pipeline-service:latest
+    container_name: itms-streamer-c13
+    restart: unless-stopped
+    network_mode: "host"
+    runtime: nvidia
+    environment:
+      - CAMERA_NAME=c13
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    volumes:
+      - ./config.json:/app/config.json:ro
+      - ./cameras:/app/cameras:ro
+      - ./models:/app/models:ro
+      - ./logs:/app/logs
+      - ./videos:/app/videos:ro
+      - /tmp/itms_events:/tmp/itms_events
+
+    # ── Camera Streamer c14 ────────────────────────────────────
+  itms-streamer-c14:
+    image: itms-pipeline-service:latest
+    container_name: itms-streamer-c14
+    restart: unless-stopped
+    network_mode: "host"
+    runtime: nvidia
+    environment:
+      - CAMERA_NAME=c14
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    volumes:
+      - ./config.json:/app/config.json:ro
+      - ./cameras:/app/cameras:ro
+      - ./models:/app/models:ro
+      - ./logs:/app/logs
+      - ./videos:/app/videos:ro
+      - /tmp/itms_events:/tmp/itms_events
+
+    # ── Camera Streamer c15 ────────────────────────────────────
+  itms-streamer-c15:
+    image: itms-pipeline-service:latest
+    container_name: itms-streamer-c15
+    restart: unless-stopped
+    network_mode: "host"
+    runtime: nvidia
+    environment:
+      - CAMERA_NAME=c15
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    volumes:
+      - ./config.json:/app/config.json:ro
+      - ./cameras:/app/cameras:ro
+      - ./models:/app/models:ro
+      - ./logs:/app/logs
+      - ./videos:/app/videos:ro
+      - /tmp/itms_events:/tmp/itms_events
+
+    # ── Camera Streamer c16 ────────────────────────────────────
+  itms-streamer-c16:
+    image: itms-pipeline-service:latest
+    container_name: itms-streamer-c16
+    restart: unless-stopped
+    network_mode: "host"
+    runtime: nvidia
+    environment:
+      - CAMERA_NAME=c16
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    volumes:
+      - ./config.json:/app/config.json:ro
+      - ./cameras:/app/cameras:ro
+      - ./models:/app/models:ro
+      - ./logs:/app/logs
+      - ./videos:/app/videos:ro
+      - /tmp/itms_events:/tmp/itms_events
+
+    # ── Camera Streamer c17 ────────────────────────────────────
+  itms-streamer-c17:
+    image: itms-pipeline-service:latest
+    container_name: itms-streamer-c17
+    restart: unless-stopped
+    network_mode: "host"
+    runtime: nvidia
+    environment:
+      - CAMERA_NAME=c17
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    volumes:
+      - ./config.json:/app/config.json:ro
+      - ./cameras:/app/cameras:ro
+      - ./models:/app/models:ro
+      - ./logs:/app/logs
+      - ./videos:/app/videos:ro
+      - /tmp/itms_events:/tmp/itms_events
+
+    # ── Camera Streamer c18 ────────────────────────────────────
+  itms-streamer-c18:
+    image: itms-pipeline-service:latest
+    container_name: itms-streamer-c18
+    restart: unless-stopped
+    network_mode: "host"
+    runtime: nvidia
+    environment:
+      - CAMERA_NAME=c18
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    volumes:
+      - ./config.json:/app/config.json:ro
+      - ./cameras:/app/cameras:ro
+      - ./models:/app/models:ro
+      - ./logs:/app/logs
+      - ./videos:/app/videos:ro
+      - /tmp/itms_events:/tmp/itms_events
+
+    # ── Camera Streamer c19 ────────────────────────────────────
+  itms-streamer-c19:
+    image: itms-pipeline-service:latest
+    container_name: itms-streamer-c19
+    restart: unless-stopped
+    network_mode: "host"
+    runtime: nvidia
+    environment:
+      - CAMERA_NAME=c19
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    volumes:
+      - ./config.json:/app/config.json:ro
+      - ./cameras:/app/cameras:ro
+      - ./models:/app/models:ro
+      - ./logs:/app/logs
+      - ./videos:/app/videos:ro
+      - /tmp/itms_events:/tmp/itms_events
+
+    # ── Camera Streamer c20 ────────────────────────────────────
+  itms-streamer-c20:
+    image: itms-pipeline-service:latest
+    container_name: itms-streamer-c20
+    restart: unless-stopped
+    network_mode: "host"
+    runtime: nvidia
+    environment:
+      - CAMERA_NAME=c20
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    volumes:
+      - ./config.json:/app/config.json:ro
+      - ./cameras:/app/cameras:ro
+      - ./models:/app/models:ro
+      - ./logs:/app/logs
+      - ./videos:/app/videos:ro
+      - /tmp/itms_events:/tmp/itms_events
+
+    # ── Camera Streamer c21 ────────────────────────────────────
+  itms-streamer-c21:
+    image: itms-pipeline-service:latest
+    container_name: itms-streamer-c21
+    restart: unless-stopped
+    network_mode: "host"
+    runtime: nvidia
+    environment:
+      - CAMERA_NAME=c21
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    volumes:
+      - ./config.json:/app/config.json:ro
+      - ./cameras:/app/cameras:ro
+      - ./models:/app/models:ro
+      - ./logs:/app/logs
+      - ./videos:/app/videos:ro
+      - /tmp/itms_events:/tmp/itms_events
+
+    # ── Camera Streamer c22 ────────────────────────────────────
+  itms-streamer-c22:
+    image: itms-pipeline-service:latest
+    container_name: itms-streamer-c22
+    restart: unless-stopped
+    network_mode: "host"
+    runtime: nvidia
+    environment:
+      - CAMERA_NAME=c22
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    volumes:
+      - ./config.json:/app/config.json:ro
+      - ./cameras:/app/cameras:ro
+      - ./models:/app/models:ro
+      - ./logs:/app/logs
+      - ./videos:/app/videos:ro
+      - /tmp/itms_events:/tmp/itms_events
+
+    # ── Camera Streamer c23 ────────────────────────────────────
+  itms-streamer-c23:
+    image: itms-pipeline-service:latest
+    container_name: itms-streamer-c23
+    restart: unless-stopped
+    network_mode: "host"
+    runtime: nvidia
+    environment:
+      - CAMERA_NAME=c23
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    volumes:
+      - ./config.json:/app/config.json:ro
+      - ./cameras:/app/cameras:ro
+      - ./models:/app/models:ro
+      - ./logs:/app/logs
+      - ./videos:/app/videos:ro
+      - /tmp/itms_events:/tmp/itms_events
+
+    # ── Camera Streamer c24 ────────────────────────────────────
+  itms-streamer-c24:
+    image: itms-pipeline-service:latest
+    container_name: itms-streamer-c24
+    restart: unless-stopped
+    network_mode: "host"
+    runtime: nvidia
+    environment:
+      - CAMERA_NAME=c24
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    volumes:
+      - ./config.json:/app/config.json:ro
+      - ./cameras:/app/cameras:ro
+      - ./models:/app/models:ro
+      - ./logs:/app/logs
+      - ./videos:/app/videos:ro
+      - /tmp/itms_events:/tmp/itms_events
+
+    # ── Camera Streamer c25 ────────────────────────────────────
+  itms-streamer-c25:
+    image: itms-pipeline-service:latest
+    container_name: itms-streamer-c25
+    restart: unless-stopped
+    network_mode: "host"
+    runtime: nvidia
+    environment:
+      - CAMERA_NAME=c25
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    volumes:
+      - ./config.json:/app/config.json:ro
+      - ./cameras:/app/cameras:ro
+      - ./models:/app/models:ro
+      - ./logs:/app/logs
+      - ./videos:/app/videos:ro
+      - /tmp/itms_events:/tmp/itms_events
+
+    # ── Camera Streamer c26 ────────────────────────────────────
+  itms-streamer-c26:
+    image: itms-pipeline-service:latest
+    container_name: itms-streamer-c26
+    restart: unless-stopped
+    network_mode: "host"
+    runtime: nvidia
+    environment:
+      - CAMERA_NAME=c26
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    volumes:
+      - ./config.json:/app/config.json:ro
+      - ./cameras:/app/cameras:ro
+      - ./models:/app/models:ro
+      - ./logs:/app/logs
+      - ./videos:/app/videos:ro
+      - /tmp/itms_events:/tmp/itms_events
+
+    # ── Camera Streamer c27 ────────────────────────────────────
+  itms-streamer-c27:
+    image: itms-pipeline-service:latest
+    container_name: itms-streamer-c27
+    restart: unless-stopped
+    network_mode: "host"
+    runtime: nvidia
+    environment:
+      - CAMERA_NAME=c27
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    volumes:
+      - ./config.json:/app/config.json:ro
+      - ./cameras:/app/cameras:ro
+      - ./models:/app/models:ro
+      - ./logs:/app/logs
+      - ./videos:/app/videos:ro
+      - /tmp/itms_events:/tmp/itms_events
+
+    # ── Camera Streamer c28 ────────────────────────────────────
+  itms-streamer-c28:
+    image: itms-pipeline-service:latest
+    container_name: itms-streamer-c28
+    restart: unless-stopped
+    network_mode: "host"
+    runtime: nvidia
+    environment:
+      - CAMERA_NAME=c28
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    volumes:
+      - ./config.json:/app/config.json:ro
+      - ./cameras:/app/cameras:ro
+      - ./models:/app/models:ro
+      - ./logs:/app/logs
+      - ./videos:/app/videos:ro
+      - /tmp/itms_events:/tmp/itms_events
+
+    # ── Camera Streamer c29 ────────────────────────────────────
+  itms-streamer-c29:
+    image: itms-pipeline-service:latest
+    container_name: itms-streamer-c29
+    restart: unless-stopped
+    network_mode: "host"
+    runtime: nvidia
+    environment:
+      - CAMERA_NAME=c29
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    volumes:
+      - ./config.json:/app/config.json:ro
+      - ./cameras:/app/cameras:ro
+      - ./models:/app/models:ro
+      - ./logs:/app/logs
+      - ./videos:/app/videos:ro
+      - /tmp/itms_events:/tmp/itms_events
+
+    # ── Camera Streamer c30 ────────────────────────────────────
+  itms-streamer-c30:
+    image: itms-pipeline-service:latest
+    container_name: itms-streamer-c30
+    restart: unless-stopped
+    network_mode: "host"
+    runtime: nvidia
+    environment:
+      - CAMERA_NAME=c30
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    volumes:
+      - ./config.json:/app/config.json:ro
+      - ./cameras:/app/cameras:ro
+      - ./models:/app/models:ro
+      - ./logs:/app/logs
+      - ./videos:/app/videos:ro
+      - /tmp/itms_events:/tmp/itms_events
+
+    # ── Camera Streamer c31 ────────────────────────────────────
+  itms-streamer-c31:
+    image: itms-pipeline-service:latest
+    container_name: itms-streamer-c31
+    restart: unless-stopped
+    network_mode: "host"
+    runtime: nvidia
+    environment:
+      - CAMERA_NAME=c31
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    volumes:
+      - ./config.json:/app/config.json:ro
+      - ./cameras:/app/cameras:ro
+      - ./models:/app/models:ro
+      - ./logs:/app/logs
+      - ./videos:/app/videos:ro
+      - /tmp/itms_events:/tmp/itms_events
+
+    # ── Camera Streamer c32 ────────────────────────────────────
+  itms-streamer-c32:
+    image: itms-pipeline-service:latest
+    container_name: itms-streamer-c32
+    restart: unless-stopped
+    network_mode: "host"
+    runtime: nvidia
+    environment:
+      - CAMERA_NAME=c32
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    volumes:
+      - ./config.json:/app/config.json:ro
+      - ./cameras:/app/cameras:ro
+      - ./models:/app/models:ro
+      - ./logs:/app/logs
+      - ./videos:/app/videos:ro
+      - /tmp/itms_events:/tmp/itms_events
+
+  #   # ── Camera Streamer c33 ──────────────────────────────────── Residency Ramp Up
+  # itms-streamer-c33:
+  #   image: itms-pipeline-service:latest
+  #   container_name: itms-streamer-c33
+  #   restart: unless-stopped
+  #   network_mode: "host"
+  #   runtime: nvidia
+  #   environment:
+  #     - CAMERA_NAME=c33
+  #   deploy:
+  #     resources:
+  #       reservations:
+  #         devices:
+  #           - driver: nvidia
+  #             count: all
+  #             capabilities: [gpu]
+  #   volumes:
+  #     - ./config.json:/app/config.json:ro
+  #     - ./cameras:/app/cameras:ro
+  #     - ./models:/app/models:ro
+  #     - ./logs:/app/logs
+  #     - ./videos:/app/videos:ro
+  #     - /tmp/itms_events:/tmp/itms_events
+
+    # ── Camera Streamer c34 ────────────────────────────────────
+  itms-streamer-c34:
+    image: itms-pipeline-service:latest
+    container_name: itms-streamer-c34
+    restart: unless-stopped
+    network_mode: "host"
+    runtime: nvidia
+    environment:
+      - CAMERA_NAME=c34
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    volumes:
+      - ./config.json:/app/config.json:ro
+      - ./cameras:/app/cameras:ro
+      - ./models:/app/models:ro
+      - ./logs:/app/logs
+      - ./videos:/app/videos:ro
+      - /tmp/itms_events:/tmp/itms_events
+
+  #   # ── Camera Streamer c35 ────────────────────────────────────
+  # itms-streamer-c35:
+  #   image: itms-pipeline-service:latest
+  #   container_name: itms-streamer-c35
+  #   restart: unless-stopped
+  #   network_mode: "host"
+  #   runtime: nvidia
+  #   environment:
+  #     - CAMERA_NAME=c35
+  #   deploy:
+  #     resources:
+  #       reservations:
+  #         devices:
+  #           - driver: nvidia
+  #             count: all
+  #             capabilities: [gpu]
+  #   volumes:
+  #     - ./config.json:/app/config.json:ro
+  #     - ./cameras:/app/cameras:ro
+  #     - ./models:/app/models:ro
+  #     - ./logs:/app/logs
+  #     - ./videos:/app/videos:ro
+  #     - /tmp/itms_events:/tmp/itms_events
+
+    # ── Camera Streamer c36 ────────────────────────────────────
+  itms-streamer-c36:
+    image: itms-pipeline-service:latest
+    container_name: itms-streamer-c36
+    restart: unless-stopped
+    network_mode: "host"
+    runtime: nvidia
+    environment:
+      - CAMERA_NAME=c36
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    volumes:
+      - ./config.json:/app/config.json:ro
+      - ./cameras:/app/cameras:ro
+      - ./models:/app/models:ro
+      - ./logs:/app/logs
+      - ./videos:/app/videos:ro
+      - /tmp/itms_events:/tmp/itms_events
+
+
+
+   # ── Plate Detection Engine ───────────────────────────────
+  plate-worker:
+    image: itms-pipeline-service:latest
+    command: ["python3", "gpu_plate_engine.py"]
+    restart: unless-stopped
+    network_mode: "host"
+    runtime: nvidia
+    deploy:
+      replicas: 3
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    volumes:
+      - ./config.json:/app/config.json:ro
+      - ./models:/app/models:ro
+      - ./logs:/app/logs
+      - /tmp/itms_events:/tmp/itms_events
+
+  # ── Character Recognition Engine ──────────────────────────
+  ocr-worker:
+    image: itms-pipeline-service:latest
+    command: ["python3", "gpu_ocr_engine.py"]
+    restart: unless-stopped
+    network_mode: "host"
+    runtime: nvidia
+    deploy:
+      replicas: 3
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: all
+              capabilities: [gpu]
+    volumes:
+      - ./config.json:/app/config.json:ro
+      - ./models:/app/models:ro
+      - ./logs:/app/logs
+      - /tmp/itms_events:/tmp/itms_events
+
+  # ── Cloud Bridge ──────────────────────────────────────────
+  minio-upload:
+    image: itms-pipeline-service:latest
+    command: ["python3", "minio_upload.py"]
+    restart: unless-stopped
+    network_mode: "host"
+    deploy:
+      replicas: 2
+    volumes:
+      - ./config.json:/app/config.json:ro
+      - ./logs:/app/logs
+      - /tmp/itms_events:/tmp/itms_events

@@ -1,0 +1,28 @@
+{
+    "camera_id": "57a93dab-58bc-43a0-9e7d-bc7e1b51cda8",
+    "camera_name": "c15",
+    "rtsp_url": "rtsp://localhost:8554/57a93dab-58bc-43a0-9e7d-bc7e1b51cda8",
+    "roi_points": [
+        [
+            0.1047,
+            0.1917
+        ],
+        [
+            0.7484,
+            0.1486
+        ],
+        [
+            0.9984,
+            0.5708
+        ],
+        [
+            0.9977,
+            0.9958
+        ],
+        [
+            0.0008,
+            0.9958
+        ]
+    ],
+    "roi_enabled": true
+}

@@ -1,0 +1,7 @@
+{
+    "camera_id": "d400e7eb-8a35-48a1-8935-eb92ea55ad9e",
+    "camera_name": "c29",
+    "rtsp_url": "rtsp://localhost:8554/d400e7eb-8a35-48a1-8935-eb92ea55ad9e",
+    "roi_points": [],
+    "roi_enabled": true
+}

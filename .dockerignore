@@ -1,0 +1,19 @@
+# Build context exclusions for ITMS Docker builds
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.git
+.gitignore
+
+# Exclude large log directories from build context
+logs/
+
+# Exclude temporary event data
+tmp/
+
+# Exclude notebook/test files
+*.ipynb
+without_ocr_consolidation.py
+run_all.sh

@@ -1,0 +1,28 @@
+{
+    "camera_id": "cc9dff45-cfd3-499f-834c-62018ddd589f",
+    "camera_name": "c7",
+    "rtsp_url": "rtsp://localhost:8554/cc9dff45-cfd3-499f-834c-62018ddd589f",
+    "roi_points": [
+        [
+            0.2922,
+            0.1597
+        ],
+        [
+            0.7336,
+            0.1389
+        ],
+        [
+            0.9953,
+            0.5764
+        ],
+        [
+            0.9977,
+            0.9917
+        ],
+        [
+            0.182,
+            0.9944
+        ]
+    ],
+    "roi_enabled": true
+}

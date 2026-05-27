@@ -1,0 +1,24 @@
+{
+    "camera_id": "5ab8cb70-bca1-4f15-8aa8-0cfde143179b",
+    "camera_name": "c33",
+    "rtsp_url": "rtsp://localhost:8554/5ab8cb70-bca1-4f15-8aa8-0cfde143179b",
+    "roi_points": [
+        [
+            0.4016,
+            0.3625
+        ],
+        [
+            0.6312,
+            0.3833
+        ],
+        [
+            0.6141,
+            0.6986
+        ],
+        [
+            0.2687,
+            0.5681
+        ]
+    ],
+    "roi_enabled": true
+}

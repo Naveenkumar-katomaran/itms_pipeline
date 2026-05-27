@@ -1,0 +1,185 @@
+{
+    "event_storage_dir": "/tmp/itms_events",
+    "output_toggles": {
+        "send_full_frames": true,
+        "send_time_crop": true,
+        "time_crop_relative_box": [
+            0.8,
+            0.0,
+            1.0,
+            0.08
+        ]
+    },
+    "logging": {
+        "log_dir": "logs",
+        "retention_days": 90
+    },
+    "rabbitmq": {
+        "host": "localhost",
+        "port": 5672,
+        "username": "guest",
+        "password": "password",
+        "queue1_name": "queue1_vehicle_crops",
+        "queue2_name": "queue2_plate_crops",
+        "queue3_name": "queue3_ocr_results",
+        "reconnect_delay_seconds": 5,
+        "prefetch_count": 32
+    },
+    "remote_rabbitmq": {
+        "host": "localhost",
+        "port": 5672,
+        "username": "guest",
+        "password": "password",
+        "queue_name": "vehicle_entries"
+    },
+    "minio": {
+        "host": "127.0.0.1:9000",
+        "username": "admin-itms",
+        "password": "admin-itms",
+        "bucket": "traffic-api",
+        "secure": false,
+        "public_url": "http://103.91.16.170:9000"
+    },
+    "violation_ids": {
+        "no_seatbelt": "d2373fcf-3cd7-48f3-889a-47be80da5632",
+        "mobile_phone_usage": "4",
+        "drinking": "5",
+        "no_helmet": "cd12fdec-87f4-496d-a66d-1dd7f05e8a2e",
+        "triples": "0f12e08d-092b-4c06-8a7a-ab99f5d31a69",
+        "wrong_direction": "d33c29f7-4111-40e5-8da4-ac8786cce711"
+    },
+    "streamer": {
+        "camera_id": "cam_01",
+        "camera_name": "s1",
+        "rtsp_url": "videos/s1.mp4",
+        "show_video": true,
+        "draw_inference": true,
+        "frame_skip": 1,
+        "reconnect_interval_sec": 2,
+        "vehicle_model": {
+            "model_path": "models/vehicle_detection_model/yolov8n.pt",
+            "imgsz": 640,
+            "conf": 0.35,
+            "iou": 0.45,
+            "device": "cuda",
+            "vehicle_classes": {
+                "car": 2,
+                "motorcycle": 3,
+                "bus": 5,
+                "truck": 7
+            }
+        },
+        "tracker": {
+            "TRACKER_MAX_AGE": 15,
+            "IOU_THRESHOLD": 0.3,
+            "MIN_HITS": 3,
+            "STRICT_CLASS_MATCHING": true
+        },
+        "vehicle_crop": {
+            "max_crops_per_vehicle": 10,
+            "publish_timeout_sec": 0.5,
+            "min_crop_width": 80,
+            "min_crop_height": 80,
+            "crop_padding": {
+                "pad_top": 200,
+                "pad_bottom": 100,
+                "pad_left": 100,
+                "pad_right": 100,
+                "motorcycle_pad_top": 1000
+            }
+        },
+        "roi_points": [],
+        "roi_enabled": true
+    },
+    "gpu_plate_engine": {
+        "batch_processing": {
+            "max_batch_size": 16,
+            "num_workers": 3,
+            "accumulate_sec": 0.1
+        },
+        "models": {
+            "bike_model": "models/secondary_detection_model/bike_model.pt",
+            "car_model": "models/secondary_detection_model/car_model.pt",
+            "device": "cuda",
+            "imgsz": 640,
+            "conf": 0.35,
+            "iou": 0.45
+        },
+        "bike_model_classes": {
+            "plate": 0,
+            "helmet": 1,
+            "no_helmet": 2,
+            "mobile_phone_usage": 3
+        },
+        "car_model_classes": {
+            "plate": 0,
+            "seatbelt": 1,
+            "no_seatbelt": 2,
+            "mobile_phone_usage": 3,
+            "drinking": 4,
+            "make": 5
+        },
+        "violation_classes": {
+            "bike": [],
+            "car": []
+        }
+    },
+    "gpu_ocr_engine": {
+        "batch_processing": {
+            "max_batch_size": 16,
+            "num_workers": 2,
+            "accumulate_sec": 0.1
+        },
+        "min_plate_length": 4,
+        "models": {
+            "ocr_model": "models/ocr_model/ocr_model.pt",
+            "device": "cuda",
+            "imgsz": 640,
+            "conf": 0.35,
+            "iou": 0.45
+        },
+        "character_classes": {
+            "0": 0,
+            "1": 1,
+            "2": 2,
+            "3": 3,
+            "4": 4,
+            "5": 5,
+            "6": 6,
+            "7": 7,
+            "8": 8,
+            "9": 9,
+            "A": 10,
+            "B": 11,
+            "C": 12,
+            "D": 13,
+            "E": 14,
+            "F": 15,
+            "G": 16,
+            "H": 17,
+            "J": 18,
+            "K": 19,
+            "L": 20,
+            "M": 21,
+            "N": 22,
+            "P": 23,
+            "Q": 24,
+            "R": 25,
+            "S": 26,
+            "T": 27,
+            "U": 28,
+            "V": 29,
+            "W": 30,
+            "X": 31,
+            "Y": 32,
+            "Z": 33,
+            "I": 34,
+            "O": 35
+        }
+    },
+    "deduplication": {
+        "enabled": true,
+        "cooldown_seconds": 60,
+        "similarity_threshold": 0.8
+    }
+}

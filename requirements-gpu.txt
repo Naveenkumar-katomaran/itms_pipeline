@@ -1,0 +1,8 @@
+ultralytics
+supervision
+opencv-python-headless
+Pillow
+pika
+numpy
+python-dotenv
+minio

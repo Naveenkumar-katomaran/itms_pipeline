@@ -1,0 +1,7 @@
+{
+    "camera_id": "5ad3ffac-990f-45f6-86d5-90bf59c2573b",
+    "camera_name": "c28",
+    "rtsp_url": "rtsp://localhost:8554/5ad3ffac-990f-45f6-86d5-90bf59c2573b",
+    "roi_points": [],
+    "roi_enabled": true
+}
